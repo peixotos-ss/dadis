@@ -1,0 +1,152 @@
+[
+  {
+    "id": 1,
+    "desc": "Nike Air Force 1 '07",
+    "imagem": "PLACEHOLDER_IMAGE_URL",
+    "valor": 799.99
+  },
+  {
+    "id": 2,
+    "desc": "Nike Air Max 90",
+    "imagem": "PLACEHOLDER_IMAGE_URL",
+    "valor": 899.99
+  },
+  {
+    "id": 3,
+    "desc": "Nike Pegasus 40",
+    "imagem": "PLACEHOLDER_IMAGE_URL",
+    "valor": 999.99
+  },
+  {
+    "id": 4,
+    "desc": "Nike Dunk Low",
+    "imagem": "PLACEHOLDER_IMAGE_URL",
+    "valor": 849.99
+  },
+  {
+    "id": 5,
+    "desc": "Camiseta Nike Dri-FIT",
+    "imagem": "PLACEHOLDER_IMAGE_URL",
+    "valor": 149.99
+  },
+  {
+    "id": 6,
+    "desc": "Blusão Nike Club Fleece",
+    "imagem": "PLACEHOLDER_IMAGE_URL",
+    "valor": 349.99
+  },
+  {
+    "id": 7,
+    "desc": "Calça Nike Club Fleece",
+    "imagem": "PLACEHOLDER_IMAGE_URL",
+    "valor": 299.99
+  },
+  {
+    "id": 8,
+    "desc": "Shorts Nike Challenger",
+    "imagem": "PLACEHOLDER_IMAGE_URL",
+    "valor": 199.99
+  },
+  {
+    "id": 9,
+    "desc": "Meia Nike Everyday (3 pares)",
+    "imagem": "PLACEHOLDER_IMAGE_URL",
+    "valor": 79.99
+  },
+  {
+    "id": 10,
+    "desc": "Mochila Nike Brasilia M",
+    "imagem": "PLACEHOLDER_IMAGE_URL",
+    "valor": 249.99
+  },
+  {
+    "id": 11,
+    "desc": "Nike LeBron 20",
+    "imagem": "PLACEHOLDER_IMAGE_URL",
+    "valor": 1499.99
+  },
+  {
+    "id": 12,
+    "desc": "Chuteira Nike Mercurial",
+    "imagem": "PLACEHOLDER_IMAGE_URL",
+    "valor": 1199.99
+  },
+  {
+    "id": 13,
+    "desc": "Boné Nike Heritage86",
+    "imagem": "PLACEHOLDER_IMAGE_URL",
+    "valor": 129.99
+  },
+  {
+    "id": 14,
+    "desc": "Top Nike Dri-FIT Swoosh",
+    "imagem": "PLACEHOLDER_IMAGE_URL",
+    "valor": 179.99
+  },
+  {
+    "id": 15,
+    "desc": "Legging Nike One",
+    "imagem": "PLACEHOLDER_IMAGE_URL",
+    "valor": 279.99
+  },
+  {
+    "id": 16,
+    "desc": "Nike Air Max Plus",
+    "imagem": "PLACEHOLDER_IMAGE_URL",
+    "valor": 1199.99
+  },
+  {
+    "id": 17,
+    "desc": "Jaqueta Nike Windrunner",
+    "imagem": "PLACEHOLDER_IMAGE_URL",
+    "valor": 499.99
+  },
+  {
+    "id": 18,
+    "desc": "Bola de Futebol Nike Academy",
+    "imagem": "PLACEHOLDER_IMAGE_URL",
+    "valor": 159.99
+  },
+  {
+    "id": 19,
+    "desc": "Nike Invincible 3",
+    "imagem": "PLACEHOLDER_IMAGE_URL",
+    "valor": 1299.99
+  },
+  {
+    "id": 20,
+    "desc": "Garrafa Nike HyperFuel",
+    "imagem": "PLACEHOLDER_IMAGE_URL",
+    "valor": 99.99
+  },
+  {
+    "id": 21,
+    "desc": "Camisa Nike Pro Dri-FIT",
+    "imagem": "PLACEHOLDER_IMAGE_URL",
+    "valor": 189.99
+  },
+  {
+    "id": 22,
+    "desc": "Nike Air Max Excee",
+    "imagem": "PLACEHOLDER_IMAGE_URL",
+    "valor": 599.99
+  },
+  {
+    "id": 23,
+    "desc": "Luvas de Goleiro Nike Match",
+    "imagem": "PLACEHOLDER_IMAGE_URL",
+    "valor": 139.99
+  },
+  {
+    "id": 24,
+    "desc": "Shorts Saia Nike Court",
+    "imagem": "PLACEHOLDER_IMAGE_URL",
+    "valor": 249.99
+  },
+  {
+    "id": 25,
+    "desc": "Nike SB Chron 2",
+    "imagem": "PLACEHOLDER_IMAGE_URL",
+    "valor": 449.99
+  }
+]
